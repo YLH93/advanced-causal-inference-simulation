@@ -1,0 +1,14 @@
+.venv/
+.uv-cache/
+.uv-python/
+.tmp/
+.agent-tmp/
+agent_tmp/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+outputs/
+outputs_smoke/
+advanced_outputs/
+advanced_outputs_smoke/
+*.egg-info/

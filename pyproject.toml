@@ -1,0 +1,27 @@
+[project]
+name = "dml-vs-ps-sim"
+version = "0.1.0"
+description = "Simulation comparing double machine learning with propensity score methods for ATE estimation."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "joblib>=1.4",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scikit-learn>=1.4",
+    "seaborn>=0.13",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.2,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

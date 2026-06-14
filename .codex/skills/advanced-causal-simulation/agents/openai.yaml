@@ -1,0 +1,8 @@
+interface:
+  display_name: "Advanced Causal Simulation"
+  short_description: "Run causal simulation studies."
+  default_prompt: "Use $advanced-causal-simulation to run an advanced causal inference simulation study, compare methods, generate figures, and update the Markdown reports."
+
+policy:
+  allow_implicit_invocation: true
+
