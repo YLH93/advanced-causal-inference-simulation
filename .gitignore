@@ -4,6 +4,7 @@
 .tmp/
 .agent-tmp/
 agent_tmp/
+.tools/
 __pycache__/
 .pytest_cache/
 .ruff_cache/
